@@ -1,0 +1,5 @@
+# screen_region_trigger 依赖
+# 安装: pip install -r requirements.txt
+
+mss>=6.1
+Pillow>=9.0
